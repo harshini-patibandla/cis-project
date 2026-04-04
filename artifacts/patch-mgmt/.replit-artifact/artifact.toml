@@ -1,5 +1,5 @@
 kind = "web"
-previewPath = "/team12-sectionA-patch-management/"
+previewPath = "/team12-section1-patch-management/"
 title = "Patch & Update Management"
 version = "1.0.0"
 id = "artifacts/patch-mgmt"
@@ -11,7 +11,7 @@ version = "1.0.0"
 
 [[services]]
 name = "web"
-paths = [ "/team12-sectionA-patch-management" ]
+paths = [ "/team12-section1-patch-management" ]
 localPort = 26106
 
 [services.development]
@@ -28,4 +28,4 @@ to = "/index.html"
 
 [services.env]
 PORT = "26106"
-BASE_PATH = "/team12-sectionA-patch-management/"
+BASE_PATH = "/team12-section1-patch-management/"
