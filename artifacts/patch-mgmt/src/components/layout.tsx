@@ -23,9 +23,16 @@ export function Layout({ children }: { children: React.ReactNode }) {
     <div className="min-h-screen flex flex-col md:flex-row bg-background text-foreground dark">
       {/* Sidebar */}
       <aside className="w-full md:w-64 border-r border-border bg-card flex flex-col flex-shrink-0">
-        <div className="h-16 flex items-center px-6 border-b border-border">
-          <Activity className="h-6 w-6 text-primary mr-3" />
-          <h1 className="text-lg font-bold tracking-tight text-primary">PATCH<span className="text-foreground">CMD</span></h1>
+        <div className="border-b border-border px-6 py-3">
+          <div className="flex items-center mb-1">
+            <Activity className="h-5 w-5 text-primary mr-2" />
+            <h1 className="text-base font-bold tracking-tight text-primary">PATCH<span className="text-foreground">CMD</span></h1>
+          </div>
+          <div className="text-xs text-muted-foreground leading-tight">
+            <span className="font-medium text-primary/70">Section 1</span>
+            <span className="mx-1.5 text-border">|</span>
+            <span className="font-medium text-primary/70">Team 12</span>
+          </div>
         </div>
         
         <nav className="flex-1 p-4 space-y-1 overflow-y-auto">
