@@ -25,3 +25,23 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - `pnpm --filter @workspace/api-server run dev` — run API server locally
 
 See the `pnpm-workspace` skill for workspace structure, TypeScript setup, and package details.
+
+## Artifacts
+
+### Patch & Update Management System (`patch-mgmt`)
+A full-stack cybersecurity patch management dashboard at `/`.
+
+**Features:**
+- Dashboard with real-time stats, risk distribution pie chart, patch compliance bar chart, high-risk system analysis
+- System inventory with version tracking, risk scores (0-100), outdated detection, search/filter
+- Patch tracker with severity/status management, mark-as-applied workflow, days delayed tracking
+- Alert center grouped by severity (Critical/High/Medium/Low), resolve workflow, filter by severity
+- Rule-based risk engine: computes risk score from days since last patch, predicts breach probability
+
+**DB tables:** `systems`, `patches`, `alerts`
+
+**Backend routes:**
+- `/api/systems` — CRUD
+- `/api/patches` — CRUD + status management
+- `/api/alerts` + `/api/alerts/:id/resolve`
+- `/api/dashboard/summary`, `/api/dashboard/risk-distribution`, `/api/dashboard/high-risk-systems`, `/api/dashboard/patch-compliance`

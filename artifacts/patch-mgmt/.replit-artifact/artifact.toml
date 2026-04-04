@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Patch & Update Management"
+version = "1.0.0"
+id = "artifacts/patch-mgmt"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 26106
+
+[services.development]
+run = "pnpm --filter @workspace/patch-mgmt run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/patch-mgmt", "run", "build" ]
+publicDir = "artifacts/patch-mgmt/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "26106"
+BASE_PATH = "/"
